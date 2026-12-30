@@ -1,0 +1,246 @@
+{
+  "Programming languages": {
+    "Python": [],
+    "C++": [
+      "cpp"
+    ],
+    "C": [],
+    "C#": [
+      "c sharp"
+    ],
+    "Java": [],
+    "JavaScript": [
+      "JS"
+    ],
+    "TypeScript": [
+      "TS"
+    ],
+    "Go": [
+      "Golang"
+    ],
+    "Rust": [],
+    "R": [],
+    "SQL": [],
+    "Bash": [],
+    "Kotlin": [],
+    "Swift": []
+  },
+  "Machine learning": {
+    "Machine Learning": [
+      "ML"
+    ],
+    "Scikit-learn": [
+      "sklearn",
+      "scikit learn"
+    ],
+    "XGBoost": [],
+    "LightGBM": [],
+    "CatBoost": [],
+    "Regression": [],
+    "Classification": [],
+    "Clustering": [],
+    "Random Forest": [
+      "random forests"
+    ],
+    "Gradient Boosting": [],
+    "Support Vector Machines": [
+      "SVM"
+    ],
+    "Reinforcement Learning": []
+  },
+  "Deep learning": {
+    "Deep Learning": [
+      "DL"
+    ],
+    "PyTorch": [],
+    "TensorFlow": [],
+    "Keras": [],
+    "CNN": [
+      "convolutional neural networks"
+    ],
+    "RNN": [
+      "recurrent neural networks"
+    ],
+    "LSTM": [],
+    "Transformers": [],
+    "Autoencoders": []
+  },
+  "NLP": {
+    "Natural Language Processing": [
+      "NLP"
+    ],
+    "NLTK": [],
+    "spaCy": [],
+    "Hugging Face": [
+      "huggingface"
+    ],
+    "Sentence Transformers": [
+      "sentence-transformers"
+    ],
+    "BERT": [],
+    "Tokenization": [],
+    "Named Entity Recognition": [
+      "NER"
+    ]
+  },
+  "Generative AI": {
+    "LLMs": [
+      "LLM",
+      "large language models",
+      "large language model"
+    ],
+    "RAG": [
+      "retrieval augmented generation",
+      "retrieval-augmented generation"
+    ],
+    "LangChain": [],
+    "LlamaIndex": [],
+    "Prompt Engineering": [],
+    "Fine-Tuning": [
+      "fine tuning",
+      "finetuning"
+    ],
+    "LoRA": [],
+    "Embeddings": [
+      "embedding"
+    ],
+    "Vector Databases": [
+      "vector database",
+      "vector stores"
+    ],
+    "FAISS": [],
+    "Generative AI": [
+      "GenAI"
+    ]
+  },
+  "Computer vision": {
+    "Computer Vision": [
+      "CV"
+    ],
+    "OpenCV": [],
+    "YOLO": [],
+    "Image Segmentation": [],
+    "Object Detection": [],
+    "Image Classification": []
+  },
+  "Data science": {
+    "Pandas": [],
+    "NumPy": [],
+    "Matplotlib": [],
+    "Seaborn": [],
+    "SciPy": [],
+    "Feature Engineering": [],
+    "Data Analysis": [],
+    "Statistics": [],
+    "Data Visualization": [],
+    "Tableau": [],
+    "Power BI": []
+  },
+  "Databases": {
+    "MySQL": [],
+    "PostgreSQL": [
+      "postgres"
+    ],
+    "MongoDB": [],
+    "Redis": [],
+    "SQLite": [],
+    "Elasticsearch": []
+  },
+  "Cloud computing": {
+    "AWS": [
+      "Amazon Web Services"
+    ],
+    "Azure": [
+      "Microsoft Azure"
+    ],
+    "Google Cloud": [
+      "GCP",
+      "Google Cloud Platform"
+    ],
+    "EC2": [],
+    "S3": [],
+    "Lambda": [
+      "AWS Lambda"
+    ],
+    "Cloud Computing": []
+  },
+  "DevOps": {
+    "Docker": [],
+    "Kubernetes": [
+      "k8s"
+    ],
+    "Jenkins": [],
+    "Git": [],
+    "GitHub Actions": [],
+    "CI/CD": [
+      "continuous integration",
+      "continuous delivery"
+    ],
+    "Linux": []
+  },
+  "Backend development": {
+    "FastAPI": [],
+    "Flask": [],
+    "Django": [],
+    "REST APIs": [
+      "REST API",
+      "RESTful API",
+      "RESTful APIs"
+    ],
+    "Node.js": [
+      "nodejs",
+      "node js"
+    ],
+    "Express.js": [
+      "expressjs"
+    ],
+    ".NET": [
+      "dotnet"
+    ],
+    "GraphQL": [],
+    "Spring Boot": [],
+    "Microservices": []
+  },
+  "Software engineering": {
+    "OOP": [
+      "object-oriented programming",
+      "object oriented programming"
+    ],
+    "Data Structures": [],
+    "Algorithms": [],
+    "System Design": [],
+    "DBMS": [
+      "database management systems"
+    ],
+    "Operating Systems": [],
+    "Computer Networks": [],
+    "Unit Testing": [],
+    "Pytest": [],
+    "Agile": []
+  },
+  "Data engineering": {
+    "Apache Spark": [
+      "PySpark",
+      "Spark"
+    ],
+    "Kafka": [
+      "Apache Kafka"
+    ],
+    "Airflow": [
+      "Apache Airflow"
+    ],
+    "ETL": [],
+    "Hadoop": [],
+    "Data Warehousing": []
+  },
+  "MLOps": {
+    "MLflow": [],
+    "DVC": [],
+    "Model Deployment": [],
+    "Model Monitoring": [],
+    "Feature Stores": [
+      "feature store"
+    ],
+    "MLOps": []
+  }
+}

@@ -1,0 +1,49 @@
+job_id,title,company,location,experience,job_type,description,source
+j01,Machine Learning Intern,Example Analytics,Bengaluru,Internship,Internship,"Required skills:
+Python, scikit-learn, Pandas, NumPy
+Train and validate classification models on tabular data.
+Preferred skills:
+MLflow",Synthetic evaluation fixture (not real listings)
+j02,Applied ML Engineer,Example Research,Hyderabad,Entry level,Full-time,"Build regression and classification pipelines using Python, XGBoost and scikit-learn. Evaluate model generalization and feature engineering.",Synthetic evaluation fixture (not real listings)
+j03,Data Scientist,Example Insights,Bengaluru,Entry level,Full-time,"Required: Python, Pandas, SQL, Statistics
+Analyze customer data and develop predictive models. Preferred: Matplotlib",Synthetic evaluation fixture (not real listings)
+j04,NLP Engineer Intern,Example Language Lab,Remote,Internship,Internship,"Required skills:
+Python, PyTorch, BERT, Natural Language Processing
+Train text classification and tokenization systems.",Synthetic evaluation fixture (not real listings)
+j05,Generative AI Developer,Example Language Lab,Remote,Entry level,Full-time,"Required: Python, RAG, LangChain, Embeddings, FAISS
+Build document question answering using vector databases and LLMs.",Synthetic evaluation fixture (not real listings)
+j06,Search and Retrieval Engineer,Example Search,Bengaluru,Entry level,Full-time,"Implement semantic search with Sentence Transformers, Python, FAISS and embeddings. Build retrieval evaluation for FAQ matching.",Synthetic evaluation fixture (not real listings)
+j07,Computer Vision Intern,Example Vision,Pune,Internship,Internship,"Required: Python, OpenCV, PyTorch, YOLO
+Develop object detection and image segmentation models for videos.",Synthetic evaluation fixture (not real listings)
+j08,Deep Learning Engineer,Example Vision,Hyderabad,Entry level,Full-time,"Required: Python, TensorFlow, CNN, Keras
+Train image classification networks and improve inference latency.",Synthetic evaluation fixture (not real listings)
+j09,C++ Software Engineer Intern,Example Systems,Bengaluru,Internship,Internship,"Required: C++, Data Structures, Algorithms, OOP, Linux
+Implement memory-efficient container libraries and optimize native code.",Synthetic evaluation fixture (not real listings)
+j10,Systems Software Developer,Example Systems,Pune,Entry level,Full-time,"Required: C++, Operating Systems, Computer Networks, Linux
+Develop low latency network services. Preferred: Rust",Synthetic evaluation fixture (not real listings)
+j11,Backend Python Developer,Example Web,Remote,Entry level,Full-time,"Required: Python, FastAPI, PostgreSQL, REST APIs, Git
+Build HTTP services, validate requests and design database queries.",Synthetic evaluation fixture (not real listings)
+j12,Java Backend Engineer,Example Web,Bengaluru,Entry level,Full-time,"Required: Java, Spring Boot, REST APIs, MySQL, OOP
+Develop transactional APIs and microservices.",Synthetic evaluation fixture (not real listings)
+j13,Frontend Engineer Intern,Example Interface,Remote,Internship,Internship,"Required: JavaScript, TypeScript, Git
+Develop accessible interactive browser interfaces and integrate API endpoints.",Synthetic evaluation fixture (not real listings)
+j14,Node.js Developer,Example Interface,Hyderabad,Entry level,Full-time,"Required: Node.js, Express.js, JavaScript, MongoDB, REST APIs
+Build event-driven web applications.",Synthetic evaluation fixture (not real listings)
+j15,Data Engineer Intern,Example Data,Bengaluru,Internship,Internship,"Required: SQL, Python, Apache Spark, ETL, Airflow
+Implement automated batch data pipelines for warehouses.",Synthetic evaluation fixture (not real listings)
+j16,Streaming Data Engineer,Example Data,Remote,Entry level,Full-time,"Required: Kafka, Apache Spark, Python, SQL
+Design streaming event ingestion and distributed processing.",Synthetic evaluation fixture (not real listings)
+j17,Cloud DevOps Engineer,Example Cloud,Pune,Entry level,Full-time,"Required: AWS, Docker, Kubernetes, Linux, CI/CD
+Maintain cloud deployment pipelines. Preferred: Jenkins",Synthetic evaluation fixture (not real listings)
+j18,MLOps Engineer,Example Cloud,Remote,Entry level,Full-time,"Required: Python, Docker, Kubernetes, MLflow, Model Deployment
+Automate model rollout and monitoring. Preferred: DVC",Synthetic evaluation fixture (not real listings)
+j19,Business Intelligence Analyst,Example Insights,Hyderabad,Entry level,Full-time,"Required: SQL, Tableau, Power BI, Data Analysis
+Construct business reports and dashboards using operational data.",Synthetic evaluation fixture (not real listings)
+j20,Quantitative Analyst Intern,Example Finance,Mumbai,Internship,Internship,"Required: Python, Statistics, NumPy, Regression
+Estimate financial risk and analyze time-series data.",Synthetic evaluation fixture (not real listings)
+j21,Database Administrator,Example Storage,Mumbai,Entry level,Full-time,"Required: PostgreSQL, MySQL, SQL, Linux
+Optimize query plans and database backups; monitor availability.",Synthetic evaluation fixture (not real listings)
+j22,Research NLP Assistant,Example Research,Bengaluru,Internship,Internship,"Analyze multilingual corpora using spaCy, NLTK, Python and Named Entity Recognition. Experiment with language models.",Synthetic evaluation fixture (not real listings)
+j23,Platform Engineer,Example Systems,Hyderabad,Entry level,Full-time,"Required: Go, Linux, Docker, Computer Networks, Redis
+Build reliable distributed services and network tooling.",Synthetic evaluation fixture (not real listings)
+j24,Marketing Coordinator,Example Media,Mumbai,Entry level,Full-time,"Plan campaign calendars, organize client events and coordinate editorial content. Excellent written communication.",Synthetic evaluation fixture (not real listings)

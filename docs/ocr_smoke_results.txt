@@ -1,0 +1,4 @@
+PASS: PDF upload, score and skill-gap analysis
+PASS: 5 recommendations
+PASS: no eligible jobs
+PASS: statistics for 250 jobs and both plots

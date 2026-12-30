@@ -1,0 +1,4 @@
+method,precision@5,recall@5,mrr,ndcg@5,query_embedding_ms,retrieval_ms
+TF-IDF + cosine,0.500000,0.868056,1.000000,0.926702,0.502469,0.183597
+Sentence Transformer + cosine,0.516667,0.888889,1.000000,0.941852,26.686446,0.094514
+FAISS + weighted reranking,0.516667,0.888889,1.000000,0.957224,26.686446,1.150675

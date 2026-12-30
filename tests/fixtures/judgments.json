@@ -1,0 +1,122 @@
+[
+  {
+    "query_id": "q01",
+    "profile": "Tabular ML",
+    "resume": "Developed a supervised learning project in Python: trained and validated random forests with scikit-learn, cleaned CSV records using Pandas and NumPy, measured F1 and regression error.",
+    "relevance": {
+      "j01": 2,
+      "j02": 2,
+      "j03": 1,
+      "j20": 1
+    }
+  },
+  {
+    "query_id": "q02",
+    "profile": "Document retrieval",
+    "resume": "Built a local document question answering assistant using Python, LangChain and FAISS. Generated sentence embeddings, indexed passages, evaluated retrieval and grounded LLM responses.",
+    "relevance": {
+      "j05": 2,
+      "j06": 2,
+      "j04": 1,
+      "j22": 1
+    }
+  },
+  {
+    "query_id": "q03",
+    "profile": "Vision",
+    "resume": "Implemented object detection on road video using OpenCV and YOLO. Trained PyTorch neural nets and evaluated segmentation and image classification results using Python.",
+    "relevance": {
+      "j07": 2,
+      "j08": 1
+    }
+  },
+  {
+    "query_id": "q04",
+    "profile": "Systems",
+    "resume": "Programming skills: C++, Linux, OOP, Data Structures, Algorithms. Implemented an STL container and custom memory allocator. Studied Operating Systems and Computer Networks.",
+    "relevance": {
+      "j09": 2,
+      "j10": 2,
+      "j23": 1
+    }
+  },
+  {
+    "query_id": "q05",
+    "profile": "API development",
+    "resume": "Created a REST API for document search using FastAPI and Python. Used PostgreSQL, Git and unit testing. Designed request validation and database queries.",
+    "relevance": {
+      "j11": 2,
+      "j12": 1,
+      "j14": 1,
+      "j21": 1
+    }
+  },
+  {
+    "query_id": "q06",
+    "profile": "Distributed data",
+    "resume": "Built a warehouse ingestion system using Python, SQL, Apache Spark and Kafka. Scheduled ETL jobs with Airflow and processed streaming events.",
+    "relevance": {
+      "j15": 2,
+      "j16": 2,
+      "j21": 1
+    }
+  },
+  {
+    "query_id": "q07",
+    "profile": "Deployment",
+    "resume": "Containerized ML inference with Docker and deployed services on Kubernetes. Configured AWS resources, Linux and CI/CD, tracked experiments with MLflow and implemented model monitoring using Python.",
+    "relevance": {
+      "j17": 2,
+      "j18": 2,
+      "j23": 1
+    }
+  },
+  {
+    "query_id": "q08",
+    "profile": "Frontend",
+    "resume": "Created a responsive browser user interface in TypeScript and JavaScript. Integrated REST APIs and used Git in a team project. Built a Node.js prototype.",
+    "relevance": {
+      "j13": 2,
+      "j14": 2
+    }
+  },
+  {
+    "query_id": "q09",
+    "profile": "NLP research",
+    "resume": "Processed multilingual text with spaCy and NLTK, implemented named entity recognition and trained a BERT classifier in PyTorch with Python.",
+    "relevance": {
+      "j04": 2,
+      "j22": 2,
+      "j06": 1
+    }
+  },
+  {
+    "query_id": "q10",
+    "profile": "Analytics",
+    "resume": "Analyzed sales records with SQL, Tableau and Power BI. Created reports, visualized metrics and used Python and Pandas for data analysis.",
+    "relevance": {
+      "j19": 2,
+      "j03": 2,
+      "j01": 1,
+      "j20": 1
+    }
+  },
+  {
+    "query_id": "q11",
+    "profile": "Relational data",
+    "resume": "Maintained PostgreSQL and MySQL databases, wrote SQL queries, optimized indexes and performed Linux backups. Built a small Java REST service.",
+    "relevance": {
+      "j21": 2,
+      "j12": 1,
+      "j11": 1
+    }
+  },
+  {
+    "query_id": "q12",
+    "profile": "Communications",
+    "resume": "Coordinated a college festival's publicity events, arranged editorial calendars and wrote newsletters for student groups.",
+    "relevance": {
+      "j24": 2
+    }
+  }
+]

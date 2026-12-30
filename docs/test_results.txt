@@ -1,0 +1,64 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/422cc5dc4376/resume_job_matcher
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.14.2
+collecting ... collected 47 items
+
+tests/test_config_evaluation.py::test_config_validates PASSED            [  2%]
+tests/test_config_evaluation.py::test_config_env PASSED                  [  4%]
+tests/test_config_evaluation.py::test_metrics PASSED                     [  6%]
+tests/test_faiss_index.py::test_retrieval_metadata PASSED                [  8%]
+tests/test_faiss_index.py::test_persistence PASSED                       [ 10%]
+tests/test_faiss_index.py::test_metadata_corruption PASSED               [ 12%]
+tests/test_faiss_index.py::test_stale PASSED                             [ 14%]
+tests/test_faiss_index.py::test_missing PASSED                           [ 17%]
+tests/test_faiss_index.py::test_empty_and_bad_vectors PASSED             [ 19%]
+tests/test_job_database.py::test_mapping_dedup_and_limit PASSED          [ 21%]
+tests/test_job_database.py::test_invalid_csv PASSED                      [ 23%]
+tests/test_job_database.py::test_roundtrip PASSED                        [ 25%]
+tests/test_job_database.py::test_empty_dataset PASSED                    [ 27%]
+tests/test_pdf_parser.py::test_valid_pdf PASSED                          [ 29%]
+tests/test_pdf_parser.py::test_mult_page PASSED                          [ 31%]
+tests/test_pdf_parser.py::test_invalid[] PASSED                          [ 34%]
+tests/test_pdf_parser.py::test_invalid[not a pdf] PASSED                 [ 36%]
+tests/test_pdf_parser.py::test_invalid[%PDF-1.7 broken] PASSED           [ 38%]
+tests/test_pdf_parser.py::test_empty PASSED                              [ 40%]
+tests/test_pdf_parser.py::test_insufficient PASSED                       [ 42%]
+tests/test_pdf_parser.py::test_limit PASSED                              [ 44%]
+tests/test_pdf_parser.py::test_pdfplumber_fallback PASSED                [ 46%]
+tests/test_real_integration.py::test_real_pdf_embedding_and_index PASSED [ 48%]
+tests/test_recommender.py::test_reranking PASSED                         [ 51%]
+tests/test_recommender.py::test_top_five_and_filtered PASSED             [ 53%]
+tests/test_recommender.py::test_pdf_to_persisted_recommendations PASSED  [ 55%]
+tests/test_similarity.py::test_cosine[a0-b0-1] PASSED                    [ 57%]
+tests/test_similarity.py::test_cosine[a1-b1-0] PASSED                    [ 59%]
+tests/test_similarity.py::test_cosine[a2-b2--1] PASSED                   [ 61%]
+tests/test_similarity.py::test_cosine[a3-b3-0] PASSED                    [ 63%]
+tests/test_similarity.py::test_weighted PASSED                           [ 65%]
+tests/test_similarity.py::test_no_target PASSED                          [ 68%]
+tests/test_similarity.py::test_negative_clamped PASSED                   [ 70%]
+tests/test_similarity.py::test_bad_vector PASSED                         [ 72%]
+tests/test_skill_extractor.py::test_case_aliases_unique PASSED           [ 74%]
+tests/test_skill_extractor.py::test_symbols_and_boundaries PASSED        [ 76%]
+tests/test_skill_extractor.py::test_short_context PASSED                 [ 78%]
+tests/test_skill_extractor.py::test_multiword PASSED                     [ 80%]
+tests/test_skill_extractor.py::test_fuzzy PASSED                         [ 82%]
+tests/test_skill_extractor.py::test_required_preferred PASSED            [ 85%]
+tests/test_skill_extractor.py::test_unclassified PASSED                  [ 87%]
+tests/test_skill_extractor.py::test_negation PASSED                      [ 89%]
+tests/test_skill_extractor.py::test_more_ambiguous_terms PASSED          [ 91%]
+tests/test_text_cleaner.py::test_html_whitespace_and_symbols PASSED      [ 93%]
+tests/test_text_cleaner.py::test_unicode_and_contacts PASSED             [ 95%]
+tests/test_text_cleaner.py::test_skill_case PASSED                       [ 97%]
+tests/test_text_cleaner.py::test_text_preserves_sentence_meaning PASSED  [100%]
+
+=============================== warnings summary ===============================
+tests/test_pdf_parser.py::test_valid_pdf
+  /home/agent/.local/lib/python3.12/site-packages/PyPDF2/__init__.py:21: DeprecationWarning: PyPDF2 is deprecated. Please move to the pypdf library instead.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 47 passed, 1 warning in 13.08s ========================
