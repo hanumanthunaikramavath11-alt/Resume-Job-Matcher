@@ -1,5 +1,7 @@
 # Resume–Job Matching & Recommendation System
 
+[![Automated Tests](https://github.com/hanumanthunaikramavath11-alt/Resume-Job-Matcher/actions/workflows/tests.yml/badge.svg)](https://github.com/hanumanthunaikramavath11-alt/Resume-Job-Matcher/actions/workflows/tests.yml)
+
 A local CPU NLP application that compares a PDF resume with a job description
 and recommends relevant postings. It combines Sentence Transformers for semantic
 similarity, a canonical technical skills taxonomy for gap analysis, and FAISS
