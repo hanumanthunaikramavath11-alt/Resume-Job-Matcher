@@ -405,3 +405,18 @@ performed here.
 
 MIT for project code. Kaggle dataset and pretrained model have separate
 licenses; download them from their original sources and comply with their terms.
+
+## Application Screenshots
+
+### Resume–Job Matching
+![Resume Matching](docs/screenshots/01-matching.png)
+
+### Job Recommendations
+![Job Recommendations](docs/screenshots/02-recommendations.png)
+
+### Dataset Information
+![Dataset Information](docs/screenshots/03-dataset.png)
+
+### Automatic OCR
+![Scanned Resume Matching](docs/screenshots/04-ocr.png)
+
